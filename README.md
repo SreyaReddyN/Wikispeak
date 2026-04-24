@@ -374,7 +374,7 @@ Submit the same question twice — the second response should return instantly w
 - BART runs on CPU — fresh queries take 20–40 seconds
 - Semantic cache (tier 2, similarity > 0.92) not yet implemented
 - Services must be manually restarted if the VM reboots
-- Cloud Run containerisation not yet configured
+
 
 ---
 
